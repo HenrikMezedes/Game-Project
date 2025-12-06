@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robot-Hero | Jogo</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      <img src="./assets/robozinho_tuc.png" alt="Logo Robot-Hero">
+      <span>Robot-Hero</span>
+    </div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="./SobreNos.html">Sobre Nós</a></li>
+      <li><a href="robot_game.html" class="ativo">Jogar</a></li>
+    </ul>
+  </nav>
+
+ <div id="container_canvas">
+  <canvas id="canvas" width="1500" height="800"></canvas>
+  <p id="msgStart">Aperte START para iniciar o jogo</p>
+  <button id="btnStart" class="game-btn">START</button>
+
+  <button id="btnRestart" class="game-btn" style="display:none;">Reiniciar</button>
+  <button id="btnVoltar" class="game-btn" style="display:none;" onclick="window.location.href='index.html'">Voltar</button>
+</div>
+
+
+
+  <script src="./script.js"></script>
+</body>
+</html>
